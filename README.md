@@ -1,5 +1,7 @@
 # BuildAutoIncrement
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 Unity Editor 脚本，用于在构建前自动递增各平台的构建号码。此插件实现了 `IPreprocessBuildWithReport` 接口，会在每次构建前自动运行。
 
 ## 功能特性
